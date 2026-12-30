@@ -255,10 +255,10 @@
 </div>
 <div class="calculator-card">
 <div class="calculator-type">
-<button class="type-btn active" onclick="setType('cgpaToPercentage')">
+<button class="type-btn active" onclick="setType('cgpaToPercentage', this)">
                     CGPA → Percentage
                 </button>
-<button class="type-btn" onclick="setType('percentageToCgpa')">
+<button class="type-btn" onclick="setType('percentageToCgpa', this)">
                     Percentage → CGPA
                 </button>
 </div>
@@ -351,14 +351,14 @@
 <script>
         let currentType = 'cgpaToPercentage';
         
-        function setType(type) {
+        function setType(type, btn) {
             currentType = type;
             
-            document.querySelectorAll('.type-btn').forEach(btn => {
-                btn.classList.remove('active');
+            document.querySelectorAll('.type-btn').forEach(b => {
+                b.classList.remove('active');
             });
             
-            event.target.classList.add('active');
+            if (btn) btn.classList.add('active');
             
             document.getElementById('cgpaToPercentage').style.display = type === 'cgpaToPercentage' ? 'block' : 'none';
             document.getElementById('percentageToCgpa').style.display = type === 'percentageToCgpa' ? 'block' : 'none';
@@ -374,8 +374,8 @@
                 return;
             }
             
-            // AKTU Formula: Percentage = (CGPA - 0.75) × 10
-            const percentage = (cgpa - 0.75) * 10;
+            // AKTU Formula: Percentage = (CGPA - 0.75) × 10 (clamped >= 0)
+            const percentage = Math.max(0, (cgpa - 0.75) * 10);
             
             displayResult(percentage.toFixed(2) + '%', getGrade(cgpa), 'percentage');
             
@@ -396,8 +396,8 @@
                 return;
             }
             
-            // AKTU Formula: CGPA = (Percentage ÷ 10) + 0.75
-            const cgpa = (percentage / 10) + 0.75;
+            // AKTU Formula: CGPA = (Percentage ÷ 10) + 0.75 (clamped <= 10.0)
+            const cgpa = Math.min(10, (percentage / 10) + 0.75);
             
             displayResult(cgpa.toFixed(2), getGrade(cgpa), 'cgpa');
             

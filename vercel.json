@@ -31,7 +31,7 @@
     },
     {
       "source": "/aktu-results.html",
-      "destination": "/results/",
+      "destination": "/results/aktu-one-view-result-2026.html",
       "permanent": true
     },
     {
@@ -42,6 +42,2431 @@
     {
       "source": "/uptac-counselling-2026.html",
       "destination": "/admissions/uptac-counselling-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/placements/aktu-college-placement-leaderboard.html",
+      "destination": "/placements/aktu-college-placement-leaderboard-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/placements/index.html",
+      "destination": "/placements/aktu-college-placement-leaderboard-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/placements/",
+      "destination": "/placements/aktu-college-placement-leaderboard-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/placements",
+      "destination": "/placements/aktu-college-placement-leaderboard-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/aktu-college-list-2026.html",
+      "destination": "/colleges/aktu-colleges-filter-directory.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/aktu-district-wise-colleges.html",
+      "destination": "/colleges/aktu-district-wise-colleges-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/index.html",
+      "destination": "/colleges/aktu-colleges-filter-directory.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/",
+      "destination": "/colleges/aktu-colleges-filter-directory.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges",
+      "destination": "/colleges/aktu-colleges-filter-directory.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/abes-engineering-ghaziabad-profile-2026.html",
+      "destination": "/colleges/profiles/abes-engineering-college-abes-ec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/abesit-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/abes-institute-of-technology-abesit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/accurate-greater-noida-profile.html",
+      "destination": "/colleges/profiles/accurate-institute-of-management-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ace-college-agra-profile.html",
+      "destination": "/colleges/profiles/ace-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/agra-college-foet-profile.html",
+      "destination": "/colleges/profiles/faculty-of-engineering-technology-agra-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/akgec-ghaziabad-profile-2026.html",
+      "destination": "/colleges/profiles/ajay-kumar-garg-engineering-college-akgec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/aligarh-college-engineering-profile.html",
+      "destination": "/colleges/profiles/aligarh-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/allenhouse-kanpur-profile.html",
+      "destination": "/colleges/profiles/allenhouse-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ambalika-institute-lucknow-profile.html",
+      "destination": "/colleges/profiles/ambalika-institute-of-management-and-technology-aimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ana-college-bareilly-profile.html",
+      "destination": "/colleges/profiles/ana-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/anand-engineering-agra-profile.html",
+      "destination": "/colleges/profiles/anand-engineering-college-aec-agra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/anand-engineering-college-agra-profile.html",
+      "destination": "/colleges/profiles/anand-engineering-college-aec-agra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/apollo-institute-kanpur-profile.html",
+      "destination": "/colleges/profiles/apollo-institute-of-technology-ait-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ashoka-institute-varanasi-profile.html",
+      "destination": "/colleges/profiles/ashoka-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/axis-colleges-kanpur-profile.html",
+      "destination": "/colleges/profiles/axis-institute-of-technology-management-aitm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/azad-institute-lucknow-profile.html",
+      "destination": "/colleges/profiles/azad-institute-of-engineering-technology-aiet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bansal-institute-lucknow-profile.html",
+      "destination": "/colleges/profiles/bansal-institute-of-engineering-technology-biet-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bbd-niit-lucknow-profile.html",
+      "destination": "/colleges/profiles/bbd-northern-india-institute-of-technology-bbdniit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bbdec-lucknow-profile.html",
+      "destination": "/colleges/profiles/babu-banarasi-das-engineering-college-bbdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bbs-allahabad-profile.html",
+      "destination": "/colleges/profiles/bbs-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bhagwant-institute-muzaffarnagar-profile.html",
+      "destination": "/colleges/profiles/bhagwant-institute-of-technology-bit-muzaffarnagar-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bharat-institute-meerut-profile.html",
+      "destination": "/colleges/profiles/bharat-institute-of-technology-bit-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/biet-jhansi-profile.html",
+      "destination": "/colleges/profiles/bundelkhand-institute-of-engineering-technology-biet-jhansi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bncet-lucknow-profile.html",
+      "destination": "/colleges/profiles/bn-college-of-engineering-technology-bncet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/bsa-college-mathura-profile.html",
+      "destination": "/colleges/profiles/bsa-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/buddha-institute-gorakhpur-profile.html",
+      "destination": "/colleges/profiles/buddha-institute-of-technology-bit-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/dewan-meerut-profile.html",
+      "destination": "/colleges/profiles/dewan-vs-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/dronacharya-greater-noida-profile.html",
+      "destination": "/colleges/profiles/dronacharya-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/eshan-college-mathura-profile.html",
+      "destination": "/colleges/profiles/eshan-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/forte-meerut-profile.html",
+      "destination": "/colleges/profiles/forte-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/future-institute-bareilly-profile.html",
+      "destination": "/colleges/profiles/future-institute-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/galgotias-college-greater-noida-profile.html",
+      "destination": "/colleges/profiles/galgotias-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/gitm-lucknow-profile.html",
+      "destination": "/colleges/profiles/goel-institute-of-technology-management-gitm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/gl-bajaj-greater-noida-profile-2026.html",
+      "destination": "/colleges/profiles/gl-bajaj-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/glbitm-greater-noida-engineering-profile.html",
+      "destination": "/colleges/profiles/gl-bajaj-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/gniot-greater-noida-profile.html",
+      "destination": "/colleges/profiles/gniot-institute-of-management-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/gnit-greater-noida-profile.html",
+      "destination": "/colleges/profiles/gnit-college-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/hbtu-kanpur-profile.html",
+      "destination": "/colleges/profiles/harcourt-butler-technical-university-hbtu-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/hcst-mathura-profile.html",
+      "destination": "/colleges/profiles/hindustan-college-of-science-and-technology-hcst-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/hitech-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/hi-tech-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/hr-institute-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/hr-institute-of-technology-hrit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/hygia-institute-lucknow-profile.html",
+      "destination": "/colleges/profiles/hygia-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ideal-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/ideal-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/iec-engineering-greater-noida-profile.html",
+      "destination": "/colleges/profiles/iec-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/iec-greater-noida-profile.html",
+      "destination": "/colleges/profiles/iec-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/iet-lucknow-profile-2026.html",
+      "destination": "/colleges/profiles/institute-of-engineering-and-technology-iet-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/iimt-greater-noida-profile.html",
+      "destination": "/colleges/profiles/iimt-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ims-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/ims-engineering-college-ims-ec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/invertis-university-bareilly-profile.html",
+      "destination": "/colleges/profiles/invertis-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ipec-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/inderprastha-engineering-college-ipec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/itm-gorakhpur-profile.html",
+      "destination": "/colleges/profiles/institute-of-technology-management-itm-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/itms-gorakhpur-profile.html",
+      "destination": "/colleges/profiles/institute-of-technology-management-itm-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/its-greater-noida-profile.html",
+      "destination": "/colleges/profiles/its-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/jss-noida-profile-2026.html",
+      "destination": "/colleges/profiles/jss-academy-of-technical-education-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kanpur-institute-technology-profile.html",
+      "destination": "/colleges/profiles/kanpur-institute-of-technology-kit-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kashi-institute-technology-varanasi-profile.html",
+      "destination": "/colleges/profiles/kashi-institute-of-technology-kit-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kashi-institute-varanasi-profile.html",
+      "destination": "/colleges/profiles/kashi-institute-of-technology-kit-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kcc-itm-greater-noida-profile.html",
+      "destination": "/colleges/profiles/kcc-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kec-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/krishna-engineering-college-kec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kiet-ghaziabad-profile-2026.html",
+      "destination": "/colleges/profiles/kiet-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/kipm-gorakhpur-profile.html",
+      "destination": "/colleges/profiles/kipm-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/knit-sultanpur-profile-2026.html",
+      "destination": "/colleges/profiles/kamla-nehru-institute-of-technology-knit-sultanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ldc-allahabad-profile.html",
+      "destination": "/colleges/profiles/ldc-institute-of-technical-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/lloyd-greater-noida-profile.html",
+      "destination": "/colleges/profiles/lloyd-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/maharana-pratap-kanpur-profile.html",
+      "destination": "/colleges/profiles/maharana-pratap-engineering-college-mpec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/mangalmay-greater-noida-profile.html",
+      "destination": "/colleges/profiles/mangalmay-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/mgim-lucknow-profile.html",
+      "destination": "/colleges/profiles/mahatma-gandhi-institute-of-technology-mgimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/miet-meerut-profile.html",
+      "destination": "/colleges/profiles/meerut-institute-of-engineering-technology-miet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/mit-moradabad-profile.html",
+      "destination": "/colleges/profiles/moradabad-institute-of-technology-mit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/naraina-college-kanpur-profile.html",
+      "destination": "/colleges/profiles/naraina-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/niet-greater-noida-profile-2026.html",
+      "destination": "/colleges/profiles/noida-institute-of-engineering-technology-niet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/psit-kanpur-profile-2026.html",
+      "destination": "/colleges/profiles/pranveer-singh-institute-of-technology-psit-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rait-rampur-profile.html",
+      "destination": "/colleges/profiles/rampur-engineering-college-rec-rampur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/raj-kumar-goel-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/raj-kumar-goel-institute-of-technology-rkgit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rbmi-bareilly-profile.html",
+      "destination": "/colleges/profiles/rakshpal-bahadur-management-institute-rbmi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rbs-bichpuri-agra-profile.html",
+      "destination": "/colleges/profiles/rbs-management-technical-campus-rbs-bichpuri-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rd-engineering-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/rd-engineering-college-rdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-ambedkar-nagar-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-ambedkar-nagar-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-azamgarh-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-azamgarh-rec-azamgarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-banda-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-banda-rec-banda-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-bijnor-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-bijnor-rec-bijnor-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-kannauj-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-kannauj-rec-kannauj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-mainpuri-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-mainpuri-rec-mainpuri-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rec-sonbhadra-profile.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-sonbhadra-rec-sonbhadra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rkgitw-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/rkgit-for-women-rkgitw-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/rr-institute-lucknow-profile.html",
+      "destination": "/colleges/profiles/rr-institute-of-modern-technology-rrimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/sanskar-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/sanskar-educational-group-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/scriet-ccsu-meerut-profile.html",
+      "destination": "/colleges/profiles/sir-chhotu-ram-institute-of-engineering-technology-scriet-ccsu-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/sd-college-muzaffarnagar-profile.html",
+      "destination": "/colleges/profiles/sd-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/shobhit-saharanpur-profile.html",
+      "destination": "/colleges/profiles/shobhit-institute-of-engineering-technology-gangoh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/shri-ramswaroop-memorial-lucknow-profile.html",
+      "destination": "/colleges/profiles/shri-ramswaroop-memorial-college-srmcem-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/siet-allahabad-profile.html",
+      "destination": "/colleges/profiles/shambhunath-institute-of-engineering-technology-siet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/skyline-greater-noida-profile.html",
+      "destination": "/colleges/profiles/skyline-institute-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/sms-lucknow-profile.html",
+      "destination": "/colleges/profiles/school-of-management-sciences-sms-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/sms-varanasi-profile.html",
+      "destination": "/colleges/profiles/school-of-management-sciences-sms-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/srmcem-lucknow-profile.html",
+      "destination": "/colleges/profiles/srm-college-of-engineering-management-srm-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/srms-cet-bareilly-profile.html",
+      "destination": "/colleges/profiles/shri-ram-murti-smarak-college-srms-cet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/srms-cetr-bareilly-profile.html",
+      "destination": "/colleges/profiles/srms-college-of-engineering-technology-research-srms-cetr-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/sunder-deep-ghaziabad-profile.html",
+      "destination": "/colleges/profiles/sunder-deep-engineering-college-sdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/suyash-institute-gorakhpur-profile.html",
+      "destination": "/colleges/profiles/suyash-institute-of-information-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/ucer-allahabad-profile.html",
+      "destination": "/colleges/profiles/united-college-of-engineering-research-ucer-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/uit-allahabad-profile.html",
+      "destination": "/colleges/profiles/united-institute-of-technology-uit-prayagraj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/vidya-meerut-profile.html",
+      "destination": "/colleges/profiles/vidya-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/profiles/vision-institute-aligarh-profile.html",
+      "destination": "/colleges/profiles/vision-institute-of-technology-aligarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-001.html",
+      "destination": "/colleges/profiles/anand-engineering-college-aec-agra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-002.html",
+      "destination": "/colleges/profiles/hindustan-college-of-science-and-technology-hcst-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-004.html",
+      "destination": "/colleges/profiles/faculty-of-engineering-technology-agra-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-014.html",
+      "destination": "/colleges/profiles/shri-ram-murti-smarak-college-srms-cet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-016.html",
+      "destination": "/colleges/profiles/moradabad-institute-of-technology-mit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-027.html",
+      "destination": "/colleges/profiles/ajay-kumar-garg-engineering-college-akgec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-029.html",
+      "destination": "/colleges/profiles/kiet-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-032.html",
+      "destination": "/colleges/profiles/abes-engineering-college-abes-ec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-036.html",
+      "destination": "/colleges/profiles/institute-of-technology-management-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-043.html",
+      "destination": "/colleges/profiles/bundelkhand-institute-of-engineering-technology-biet-jhansi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-045.html",
+      "destination": "/colleges/profiles/radha-govind-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-047.html",
+      "destination": "/colleges/profiles/maharana-pratap-engineering-college-mpec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-052.html",
+      "destination": "/colleges/profiles/institute-of-engineering-and-technology-iet-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-053.html",
+      "destination": "/colleges/profiles/azad-institute-of-engineering-technology-aiet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-056.html",
+      "destination": "/colleges/profiles/bbd-northern-india-institute-of-technology-bbdniit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-057.html",
+      "destination": "/colleges/profiles/iec-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-061.html",
+      "destination": "/colleges/profiles/harcourt-butler-technical-university-hbtu-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-064.html",
+      "destination": "/colleges/profiles/bsa-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-068.html",
+      "destination": "/colleges/profiles/inderprastha-engineering-college-ipec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-070.html",
+      "destination": "/colleges/profiles/ims-engineering-college-ims-ec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-073.html",
+      "destination": "/colleges/profiles/forte-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-091-l.html",
+      "destination": "/colleges/profiles/babu-banarasi-das-institute-of-technology-management-bbditm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-091.html",
+      "destination": "/colleges/profiles/jss-academy-of-technical-education-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-097.html",
+      "destination": "/colleges/profiles/galgotias-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-104.html",
+      "destination": "/colleges/profiles/kamla-nehru-institute-of-technology-knit-sultanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-105.html",
+      "destination": "/colleges/profiles/united-college-of-engineering-research-ucer-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-106.html",
+      "destination": "/colleges/profiles/united-institute-of-technology-uit-prayagraj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-108.html",
+      "destination": "/colleges/profiles/meerut-institute-of-engineering-technology-miet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-109.html",
+      "destination": "/colleges/profiles/aligarh-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-110.html",
+      "destination": "/colleges/profiles/vision-institute-of-technology-aligarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-111.html",
+      "destination": "/colleges/profiles/bbs-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-112.html",
+      "destination": "/colleges/profiles/shambhunath-institute-of-engineering-technology-siet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-120.html",
+      "destination": "/colleges/profiles/institute-of-technology-management-itm-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-126.html",
+      "destination": "/colleges/profiles/raj-kumar-goel-institute-of-technology-rkgit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-127.html",
+      "destination": "/colleges/profiles/bharat-institute-of-technology-bit-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-128.html",
+      "destination": "/colleges/profiles/rampur-engineering-college-rec-rampur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-129.html",
+      "destination": "/colleges/profiles/dewan-vs-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-130.html",
+      "destination": "/colleges/profiles/shri-ramswaroop-memorial-college-srmcem-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-132.html",
+      "destination": "/colleges/profiles/gniot-institute-of-management-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-133.html",
+      "destination": "/colleges/profiles/noida-institute-of-engineering-technology-niet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-140.html",
+      "destination": "/colleges/profiles/invertis-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-143.html",
+      "destination": "/colleges/profiles/shanti-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-144.html",
+      "destination": "/colleges/profiles/ldc-institute-of-technical-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-151.html",
+      "destination": "/colleges/profiles/skyline-institute-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-152.html",
+      "destination": "/colleges/profiles/mangalmay-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-164.html",
+      "destination": "/colleges/profiles/pranveer-singh-institute-of-technology-psit-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-165.html",
+      "destination": "/colleges/profiles/kanpur-institute-of-technology-kit-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-174.html",
+      "destination": "/colleges/profiles/eshan-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-192.html",
+      "destination": "/colleges/profiles/gl-bajaj-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-195.html",
+      "destination": "/colleges/profiles/srm-college-of-engineering-management-srm-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-203.html",
+      "destination": "/colleges/profiles/babu-mukut-bihari-lal-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-204.html",
+      "destination": "/colleges/profiles/brahmanand-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-210.html",
+      "destination": "/colleges/profiles/marathwada-mitra-mandal-institute-of-technology-bulandshahr-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-211.html",
+      "destination": "/colleges/profiles/rakshpal-bahadur-management-institute-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-216.html",
+      "destination": "/colleges/profiles/iimt-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-222.html",
+      "destination": "/colleges/profiles/its-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-225.html",
+      "destination": "/colleges/profiles/accurate-institute-of-management-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-229.html",
+      "destination": "/colleges/profiles/abes-institute-of-technology-abesit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-230.html",
+      "destination": "/colleges/profiles/hr-institute-of-technology-hrit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-231.html",
+      "destination": "/colleges/profiles/rd-engineering-college-rdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-240.html",
+      "destination": "/colleges/profiles/rakshpal-bahadur-management-institute-rbmi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-241.html",
+      "destination": "/colleges/profiles/future-institute-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-243.html",
+      "destination": "/colleges/profiles/vidya-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-244.html",
+      "destination": "/colleges/profiles/ana-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-246.html",
+      "destination": "/colleges/profiles/shobhit-institute-of-engineering-technology-gangoh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-247.html",
+      "destination": "/colleges/profiles/disha-institute-of-science-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-249.html",
+      "destination": "/colleges/profiles/north-india-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-250.html",
+      "destination": "/colleges/profiles/vivekananda-college-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-252.html",
+      "destination": "/colleges/profiles/institute-of-technology-management-aligarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-255.html",
+      "destination": "/colleges/profiles/saraswati-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-256.html",
+      "destination": "/colleges/profiles/jms-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-260.html",
+      "destination": "/colleges/profiles/monad-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-262.html",
+      "destination": "/colleges/profiles/lord-krishna-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-268.html",
+      "destination": "/colleges/profiles/kalka-institute-for-research-and-advanced-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-272.html",
+      "destination": "/colleges/profiles/translam-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-274.html",
+      "destination": "/colleges/profiles/dronacharya-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-275.html",
+      "destination": "/colleges/profiles/apex-institute-of-technology-rampur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-278.html",
+      "destination": "/colleges/profiles/mit-college-of-management-moradabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-285.html",
+      "destination": "/colleges/profiles/khandelwal-college-of-management-science-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-290.html",
+      "destination": "/colleges/profiles/ideal-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-293.html",
+      "destination": "/colleges/profiles/neelkanth-group-of-educational-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-301.html",
+      "destination": "/colleges/profiles/rkgit-for-women-rkgitw-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-303.html",
+      "destination": "/colleges/profiles/dr-kn-modi-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-304.html",
+      "destination": "/colleges/profiles/dr-kn-modi-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-318.html",
+      "destination": "/colleges/profiles/shri-siddhi-vinayak-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-321.html",
+      "destination": "/colleges/profiles/lotus-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-333.html",
+      "destination": "/colleges/profiles/rajshree-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-340.html",
+      "destination": "/colleges/profiles/aryabhatt-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-354.html",
+      "destination": "/colleges/profiles/ganeshi-lal-bajaj-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-360.html",
+      "destination": "/colleges/profiles/hardayal-technical-campus-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-365.html",
+      "destination": "/colleges/profiles/neelam-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-368.html",
+      "destination": "/colleges/profiles/ashoka-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-371.html",
+      "destination": "/colleges/profiles/devprayag-institute-of-technical-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-376.html",
+      "destination": "/colleges/profiles/hmfa-memorial-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-380.html",
+      "destination": "/colleges/profiles/vindhya-institute-of-technology-science-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-388.html",
+      "destination": "/colleges/profiles/chhatrapati-shahuji-maharaj-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-390.html",
+      "destination": "/colleges/profiles/prasad-institute-of-management-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-392.html",
+      "destination": "/colleges/profiles/goel-institute-of-technology-management-gitm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-395.html",
+      "destination": "/colleges/profiles/rbs-management-technical-campus-rbs-bichpuri-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-398.html",
+      "destination": "/colleges/profiles/laxmi-narain-college-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-402.html",
+      "destination": "/colleges/profiles/central-institute-of-plastics-engineering-technology-cipet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-406.html",
+      "destination": "/colleges/profiles/rr-institute-of-modern-technology-rrimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-410.html",
+      "destination": "/colleges/profiles/gcrg-group-of-institutions-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-414.html",
+      "destination": "/colleges/profiles/aryavart-institute-of-higher-education-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-418.html",
+      "destination": "/colleges/profiles/mg-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-422.html",
+      "destination": "/colleges/profiles/bansal-institute-of-engineering-technology-biet-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-425.html",
+      "destination": "/colleges/profiles/bn-college-of-engineering-technology-bncet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-427.html",
+      "destination": "/colleges/profiles/kashi-institute-of-technology-kit-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-428.html",
+      "destination": "/colleges/profiles/apollo-institute-of-technology-ait-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-434.html",
+      "destination": "/colleges/profiles/dr-mc-saxena-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-440.html",
+      "destination": "/colleges/profiles/school-of-management-sciences-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-450.html",
+      "destination": "/colleges/profiles/shivdan-singh-institute-of-technology-aligarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-451.html",
+      "destination": "/colleges/profiles/srms-college-of-engineering-technology-research-srms-cetr-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-455.html",
+      "destination": "/colleges/profiles/prabhat-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-459.html",
+      "destination": "/colleges/profiles/bbs-institute-of-management-technology-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-460.html",
+      "destination": "/colleges/profiles/bhabha-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-465.html",
+      "destination": "/colleges/profiles/vision-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-470.html",
+      "destination": "/colleges/profiles/advance-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-475.html",
+      "destination": "/colleges/profiles/indus-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-480.html",
+      "destination": "/colleges/profiles/rama-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-486.html",
+      "destination": "/colleges/profiles/kcc-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-488.html",
+      "destination": "/colleges/profiles/sd-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-490.html",
+      "destination": "/colleges/profiles/sunder-deep-engineering-college-sdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-492.html",
+      "destination": "/colleges/profiles/suyash-institute-of-information-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-495.html",
+      "destination": "/colleges/profiles/dr-virendra-swarup-institute-of-computer-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-502.html",
+      "destination": "/colleges/profiles/bhagwant-institute-of-technology-bit-muzaffarnagar-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-508.html",
+      "destination": "/colleges/profiles/babu-banarasi-das-engineering-college-bbdec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-512.html",
+      "destination": "/colleges/profiles/school-of-management-sciences-sms-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-514.html",
+      "destination": "/colleges/profiles/axis-institute-of-technology-management-aitm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-520.html",
+      "destination": "/colleges/profiles/dr-ambedkar-institute-of-technology-for-divyangjan-aith-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-525.html",
+      "destination": "/colleges/profiles/institute-of-cooperative-corporate-management-icmrt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-528.html",
+      "destination": "/colleges/profiles/bhagwant-institute-of-engineering-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-530.html",
+      "destination": "/colleges/profiles/up-institute-of-design-upid-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-532.html",
+      "destination": "/colleges/profiles/sanskar-educational-group-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-535.html",
+      "destination": "/colleges/profiles/centre-for-advanced-studies-aktu-cas-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-539.html",
+      "destination": "/colleges/profiles/lloyd-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-543.html",
+      "destination": "/colleges/profiles/sir-chhotu-ram-institute-of-engineering-technology-scriet-ccsu-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-550.html",
+      "destination": "/colleges/profiles/kashi-school-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-555.html",
+      "destination": "/colleges/profiles/saraswati-higher-education-technical-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-560.html",
+      "destination": "/colleges/profiles/jeevan-deep-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-567.html",
+      "destination": "/colleges/profiles/hygia-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-570.html",
+      "destination": "/colleges/profiles/maa-gayatri-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-575.html",
+      "destination": "/colleges/profiles/babu-sunder-singh-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-578.html",
+      "destination": "/colleges/profiles/krishna-engineering-college-kec-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-580.html",
+      "destination": "/colleges/profiles/ace-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-585.html",
+      "destination": "/colleges/profiles/gl-bajaj-group-of-institutions-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-590.html",
+      "destination": "/colleges/profiles/shree-ganpati-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-592.html",
+      "destination": "/colleges/profiles/gnit-college-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-595.html",
+      "destination": "/colleges/profiles/bhagwati-institute-of-technology-science-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-600.html",
+      "destination": "/colleges/profiles/krishna-institute-of-technology-kiot-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-605.html",
+      "destination": "/colleges/profiles/babu-banarasi-das-university-faculty-of-tech-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-610.html",
+      "destination": "/colleges/profiles/integral-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-612.html",
+      "destination": "/colleges/profiles/unnati-management-college-faculty-of-tech-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-615.html",
+      "destination": "/colleges/profiles/era-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-620.html",
+      "destination": "/colleges/profiles/amity-university-lucknow-campus-faculty-of-engg-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-621.html",
+      "destination": "/colleges/profiles/mahatma-gandhi-institute-of-technology-mgimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-628.html",
+      "destination": "/colleges/profiles/prasad-institute-of-technology-jaunpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-630.html",
+      "destination": "/colleges/profiles/sharda-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-635.html",
+      "destination": "/colleges/profiles/bennett-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-640.html",
+      "destination": "/colleges/profiles/shiv-nadar-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-645.html",
+      "destination": "/colleges/profiles/noida-international-university-school-of-engg-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-648.html",
+      "destination": "/colleges/profiles/lucknow-institute-of-technology-lit-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-650.html",
+      "destination": "/colleges/profiles/iilm-university-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-651.html",
+      "destination": "/colleges/profiles/hi-tech-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-655.html",
+      "destination": "/colleges/profiles/galgotias-university-school-of-computing-tech-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-660.html",
+      "destination": "/colleges/profiles/mangalayatan-university-institute-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-665.html",
+      "destination": "/colleges/profiles/teerthanker-mahaveer-university-faculty-of-engg-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-670.html",
+      "destination": "/colleges/profiles/iftm-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-672.html",
+      "destination": "/colleges/profiles/anand-international-college-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-675.html",
+      "destination": "/colleges/profiles/swami-vivekanand-subharti-university-engg-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-680.html",
+      "destination": "/colleges/profiles/shobhit-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-681.html",
+      "destination": "/colleges/profiles/rameshwaram-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-685.html",
+      "destination": "/colleges/profiles/iimt-university-college-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-690.html",
+      "destination": "/colleges/profiles/gla-university-institute-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-695.html",
+      "destination": "/colleges/profiles/sanskriti-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-700.html",
+      "destination": "/colleges/profiles/monad-university-school-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-705.html",
+      "destination": "/colleges/profiles/sharda-group-of-institutions-sgi-agra-mathura-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-710.html",
+      "destination": "/colleges/profiles/dayalbagh-educational-institute-dei-deemed-univ-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-711.html",
+      "destination": "/colleges/profiles/vbs-purvanchal-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-715.html",
+      "destination": "/colleges/profiles/sam-higginbottom-university-of-agriculture-shuats-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-720.html",
+      "destination": "/colleges/profiles/motilal-nehru-national-institute-of-technology-mnnit-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-725.html",
+      "destination": "/colleges/profiles/indian-institute-of-information-technology-iiit-allahabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-727.html",
+      "destination": "/colleges/profiles/maharana-institute-of-professional-studies-mips-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-729.html",
+      "destination": "/colleges/profiles/priyadarshini-college-of-computer-sciences-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-730.html",
+      "destination": "/colleges/profiles/indian-institute-of-information-technology-iiit-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-732.html",
+      "destination": "/colleges/profiles/ambalika-institute-of-management-and-technology-aimt-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-735.html",
+      "destination": "/colleges/profiles/indian-institute-of-technology-iit-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-740.html",
+      "destination": "/colleges/profiles/buddha-institute-of-technology-bit-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-745.html",
+      "destination": "/colleges/profiles/indian-institute-of-technology-iit-bhu-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-751.html",
+      "destination": "/colleges/profiles/bundelkhand-institute-of-information-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-752.html",
+      "destination": "/colleges/profiles/jhansi-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-753.html",
+      "destination": "/colleges/profiles/shrinathji-institute-of-technology-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-754.html",
+      "destination": "/colleges/profiles/swami-vivekanand-college-of-professional-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-755.html",
+      "destination": "/colleges/profiles/technical-education-research-institute-ghazipur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-756.html",
+      "destination": "/colleges/profiles/orai-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-757.html",
+      "destination": "/colleges/profiles/chitrakoot-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-758.html",
+      "destination": "/colleges/profiles/lalitpur-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-759.html",
+      "destination": "/colleges/profiles/banda-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-760.html",
+      "destination": "/colleges/profiles/mahoba-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-761.html",
+      "destination": "/colleges/profiles/hamirpur-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-762.html",
+      "destination": "/colleges/profiles/mirzapur-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-763.html",
+      "destination": "/colleges/profiles/bhadohi-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-764.html",
+      "destination": "/colleges/profiles/indian-institute-of-carpet-technology-iict-bhadohi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-765.html",
+      "destination": "/colleges/profiles/sonbhadra-institute-of-science-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-766.html",
+      "destination": "/colleges/profiles/ayodhya-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-767.html",
+      "destination": "/colleges/profiles/faculty-of-engineering-technology-dr-rmlau-ayodhya-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-768.html",
+      "destination": "/colleges/profiles/amethi-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-769.html",
+      "destination": "/colleges/profiles/rajiv-gandhi-institute-of-petroleum-technology-rgipt-amethi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-770.html",
+      "destination": "/colleges/profiles/feroze-gandhi-institute-of-engineering-technology-fgiet-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-771.html",
+      "destination": "/colleges/profiles/national-institute-of-fashion-technology-nift-rae-bareli-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-772.html",
+      "destination": "/colleges/profiles/school-of-management-sciences-sms-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-773.html",
+      "destination": "/colleges/profiles/unnao-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-774.html",
+      "destination": "/colleges/profiles/hardoi-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-775.html",
+      "destination": "/colleges/profiles/sitapur-institute-of-technology-and-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-776.html",
+      "destination": "/colleges/profiles/lakhimpur-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-777.html",
+      "destination": "/colleges/profiles/barabanki-institute-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-778.html",
+      "destination": "/colleges/profiles/sherwood-college-of-engineering-research-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-779.html",
+      "destination": "/colleges/profiles/jahangirabad-institute-of-technology-jit-barabanki-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-780.html",
+      "destination": "/colleges/profiles/gonda-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-781.html",
+      "destination": "/colleges/profiles/bahraich-institute-of-science-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-782.html",
+      "destination": "/colleges/profiles/balrampur-college-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-783.html",
+      "destination": "/colleges/profiles/shravasti-institute-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-784.html",
+      "destination": "/colleges/profiles/siddharth-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-785.html",
+      "destination": "/colleges/profiles/siddharth-university-faculty-of-engineering-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-786.html",
+      "destination": "/colleges/profiles/allenhouse-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-787.html",
+      "destination": "/colleges/profiles/basti-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-788.html",
+      "destination": "/colleges/profiles/sant-kabir-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-789.html",
+      "destination": "/colleges/profiles/maharajganj-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-790.html",
+      "destination": "/colleges/profiles/kushinagar-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-791.html",
+      "destination": "/colleges/profiles/deoria-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-792.html",
+      "destination": "/colleges/profiles/microtek-college-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-793.html",
+      "destination": "/colleges/profiles/madan-mohan-malaviya-university-of-technology-mmmut-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-794.html",
+      "destination": "/colleges/profiles/ballia-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-795.html",
+      "destination": "/colleges/profiles/jananayak-chandrashekhar-university-faculty-of-tech-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-796.html",
+      "destination": "/colleges/profiles/chandauli-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-797.html",
+      "destination": "/colleges/profiles/kaushambi-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-798.html",
+      "destination": "/colleges/profiles/pratapgarh-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-799.html",
+      "destination": "/colleges/profiles/fatehpur-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-801.html",
+      "destination": "/colleges/profiles/noida-international-engineering-institute-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-802.html",
+      "destination": "/colleges/profiles/etawah-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-803.html",
+      "destination": "/colleges/profiles/naraina-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-804.html",
+      "destination": "/colleges/profiles/baba-saheb-dr-br-ambedkar-college-of-agril-engg-tech-caet-etawah-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-805.html",
+      "destination": "/colleges/profiles/auraiya-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-806.html",
+      "destination": "/colleges/profiles/farrukhabad-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-807.html",
+      "destination": "/colleges/profiles/etah-college-of-engineering-and-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-808.html",
+      "destination": "/colleges/profiles/kipm-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-809.html",
+      "destination": "/colleges/profiles/kasganj-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-810.html",
+      "destination": "/colleges/profiles/hathras-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-811.html",
+      "destination": "/colleges/profiles/saroj-institute-of-technology-management-sitm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-812.html",
+      "destination": "/colleges/profiles/firozabad-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-813.html",
+      "destination": "/colleges/profiles/badaun-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-814.html",
+      "destination": "/colleges/profiles/pilibhit-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-815.html",
+      "destination": "/colleges/profiles/shahjahanpur-institute-of-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-816.html",
+      "destination": "/colleges/profiles/sambhal-college-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-817.html",
+      "destination": "/colleges/profiles/amroha-institute-of-technology-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-818.html",
+      "destination": "/colleges/profiles/shamli-institute-of-engineering-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-819.html",
+      "destination": "/colleges/profiles/baghpat-college-of-engineering-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-820.html",
+      "destination": "/colleges/profiles/rd-engineering-college-faculty-of-management-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-821.html",
+      "destination": "/colleges/profiles/ims-institute-of-technology-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-822.html",
+      "destination": "/colleges/profiles/jaipuria-institute-of-management-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-823.html",
+      "destination": "/colleges/profiles/institute-of-management-studies-ims-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-824.html",
+      "destination": "/colleges/profiles/hierank-business-school-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-825.html",
+      "destination": "/colleges/profiles/asian-school-of-business-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-826.html",
+      "destination": "/colleges/profiles/apeejay-institute-of-technology-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-827.html",
+      "destination": "/colleges/profiles/accurate-institute-of-advanced-management-gr-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-828.html",
+      "destination": "/colleges/profiles/united-institute-of-management-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-829.html",
+      "destination": "/colleges/profiles/noida-institute-of-management-studies-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-830.html",
+      "destination": "/colleges/profiles/gl-bajaj-institute-of-management-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-831.html",
+      "destination": "/colleges/profiles/lloyd-business-school-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-832.html",
+      "destination": "/colleges/profiles/krishna-girls-engineering-college-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-833.html",
+      "destination": "/colleges/profiles/iimt-college-of-management-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-834.html",
+      "destination": "/colleges/profiles/iimt-college-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-835.html",
+      "destination": "/colleges/profiles/lloyd-institute-of-management-and-technology-pharm-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-836.html",
+      "destination": "/colleges/profiles/galgotias-college-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-837.html",
+      "destination": "/colleges/profiles/niet-institute-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-838.html",
+      "destination": "/colleges/profiles/kiet-school-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-839.html",
+      "destination": "/colleges/profiles/ipec-college-of-management-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-840.html",
+      "destination": "/colleges/profiles/ims-college-of-management-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-841.html",
+      "destination": "/colleges/profiles/srms-college-of-pharmacy-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-842.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-banda-rec-banda-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-843.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-bijnor-rec-bijnor-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-844.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-azamgarh-rec-azamgarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-845.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-ambedkar-nagar-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-846.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-kannauj-rec-kannauj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-847.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-mainpuri-rec-mainpuri-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-848.html",
+      "destination": "/colleges/profiles/rajkiya-engineering-college-sonbhadra-rec-sonbhadra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-849.html",
+      "destination": "/colleges/profiles/united-institute-of-pharmacy-prayagraj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-850.html",
+      "destination": "/colleges/profiles/psit-college-of-higher-education-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-851.html",
+      "destination": "/colleges/profiles/shambhunath-institute-of-pharmacy-prayagraj-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-852.html",
+      "destination": "/colleges/profiles/pranveer-singh-institute-of-pharmacy-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-853.html",
+      "destination": "/colleges/profiles/maharana-pratap-college-of-pharmacy-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-854.html",
+      "destination": "/colleges/profiles/kanpur-institute-of-pharmacy-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-855.html",
+      "destination": "/colleges/profiles/axis-institute-of-pharmacy-kanpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-856.html",
+      "destination": "/colleges/profiles/miet-school-of-pharmacy-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-857.html",
+      "destination": "/colleges/profiles/dewan-school-of-pharmacy-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-858.html",
+      "destination": "/colleges/profiles/vidya-institute-of-pharmacy-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-859.html",
+      "destination": "/colleges/profiles/anand-college-of-pharmacy-agra-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-860.html",
+      "destination": "/colleges/profiles/hindustan-institute-of-pharmacy-mathura-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-861.html",
+      "destination": "/colleges/profiles/rbs-management-technical-campus-pharmacy-wing-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-862.html",
+      "destination": "/colleges/profiles/babu-banarasi-das-college-of-dental-sciences-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-863.html",
+      "destination": "/colleges/profiles/saraswati-dental-college-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-864.html",
+      "destination": "/colleges/profiles/subharti-dental-college-meerut-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-865.html",
+      "destination": "/colleges/profiles/santosh-dental-college-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-866.html",
+      "destination": "/colleges/profiles/itm-college-of-pharmacy-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-867.html",
+      "destination": "/colleges/profiles/kipm-college-of-pharmacy-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-868.html",
+      "destination": "/colleges/profiles/buddha-institute-of-pharmacy-gorakhpur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-869.html",
+      "destination": "/colleges/profiles/ashoka-institute-of-pharmacy-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-870.html",
+      "destination": "/colleges/profiles/kashi-institute-of-pharmacy-varanasi-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-871.html",
+      "destination": "/colleges/profiles/aryakul-college-of-pharmacy-research-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-872.html",
+      "destination": "/colleges/profiles/goel-institute-of-pharmacy-sciences-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-873.html",
+      "destination": "/colleges/profiles/bansal-college-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-874.html",
+      "destination": "/colleges/profiles/bn-college-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-875.html",
+      "destination": "/colleges/profiles/rr-college-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-876.html",
+      "destination": "/colleges/profiles/hygia-academy-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-877.html",
+      "destination": "/colleges/profiles/rameshwaram-institute-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-878.html",
+      "destination": "/colleges/profiles/saroj-institute-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-879.html",
+      "destination": "/colleges/profiles/central-institute-of-pharmacy-lucknow-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-880.html",
+      "destination": "/colleges/profiles/future-institute-of-pharmacy-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-881.html",
+      "destination": "/colleges/profiles/rajshree-college-of-pharmacy-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-882.html",
+      "destination": "/colleges/profiles/ana-institute-of-pharmaceutical-sciences-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-883.html",
+      "destination": "/colleges/profiles/shri-siddhi-vinayak-institute-of-pharmacy-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-884.html",
+      "destination": "/colleges/profiles/lotus-institute-of-pharmacy-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-885.html",
+      "destination": "/colleges/profiles/mit-college-of-pharmacy-moradabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-886.html",
+      "destination": "/colleges/profiles/apex-institute-of-pharmacy-rampur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-887.html",
+      "destination": "/colleges/profiles/disha-institute-of-pharmacy-bijnor-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-888.html",
+      "destination": "/colleges/profiles/saraswati-institute-of-pharmacy-hapur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-889.html",
+      "destination": "/colleges/profiles/jms-college-of-pharmacy-hapur-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-890.html",
+      "destination": "/colleges/profiles/shree-ganpati-institute-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-891.html",
+      "destination": "/colleges/profiles/hr-institute-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-892.html",
+      "destination": "/colleges/profiles/sanskar-college-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-893.html",
+      "destination": "/colleges/profiles/sunder-deep-pharmacy-college-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-894.html",
+      "destination": "/colleges/profiles/lord-krishna-college-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-895.html",
+      "destination": "/colleges/profiles/accurate-college-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-896.html",
+      "destination": "/colleges/profiles/gniot-institute-of-professional-studies-gr-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-897.html",
+      "destination": "/colleges/profiles/gl-bajaj-group-of-institutions-gr-noida-campus-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-898.html",
+      "destination": "/colleges/profiles/kcc-institute-of-legal-higher-education-gr-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-899.html",
+      "destination": "/colleges/profiles/dronacharya-school-of-management-gr-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-900.html",
+      "destination": "/colleges/profiles/iimt-college-of-science-technology-gr-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-901.html",
+      "destination": "/colleges/profiles/lloyd-law-college-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-902.html",
+      "destination": "/colleges/profiles/mangalmay-institute-of-management-technology-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-903.html",
+      "destination": "/colleges/profiles/skyline-business-school-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-904.html",
+      "destination": "/colleges/profiles/gnit-college-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-905.html",
+      "destination": "/colleges/profiles/iec-school-of-pharmacy-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-906.html",
+      "destination": "/colleges/profiles/vivekananda-college-of-law-management-aligarh-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-907.html",
+      "destination": "/colleges/profiles/institute-of-technology-science-its-mohan-nagar-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-908.html",
+      "destination": "/colleges/profiles/its-dental-college-muradnagar-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-909.html",
+      "destination": "/colleges/profiles/its-dental-college-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-910.html",
+      "destination": "/colleges/profiles/its-school-of-management-greater-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-911.html",
+      "destination": "/colleges/profiles/ims-law-college-noida-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-912.html",
+      "destination": "/colleges/profiles/jaipuria-school-of-business-indirapuram-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-913.html",
+      "destination": "/colleges/profiles/inmantec-institutions-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-914.html",
+      "destination": "/colleges/profiles/abesit-college-of-pharmacy-ghaziabad-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-lu-eng.html",
+      "destination": "/colleges/profiles/faculty-of-engineering-technology-lucknow-university-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-mjpru-eng.html",
+      "destination": "/colleges/profiles/faculty-of-engineering-technology-mjpru-bareilly-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/colleges/codes/code-uiet-k.html",
+      "destination": "/colleges/profiles/university-institute-of-engineering-and-technology-uiet-csjmu-profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/notes/index.html",
+      "destination": "/notes/aktu-pyq-notes-quantum-hub.html",
+      "permanent": true
+    },
+    {
+      "source": "/notes/",
+      "destination": "/notes/aktu-pyq-notes-quantum-hub.html",
+      "permanent": true
+    },
+    {
+      "source": "/notes",
+      "destination": "/notes/aktu-pyq-notes-quantum-hub.html",
+      "permanent": true
+    },
+    {
+      "source": "/results/aktu-erp-login-result.html",
+      "destination": "/results/aktu-erp-login-result-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/results/index.html",
+      "destination": "/results/aktu-one-view-result-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/results/",
+      "destination": "/results/aktu-one-view-result-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/results",
+      "destination": "/results/aktu-one-view-result-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/syllabus/index.html",
+      "destination": "/syllabus.html",
+      "permanent": true
+    },
+    {
+      "source": "/syllabus/",
+      "destination": "/syllabus.html",
+      "permanent": true
+    },
+    {
+      "source": "/syllabus",
+      "destination": "/syllabus.html",
+      "permanent": true
+    },
+    {
+      "source": "/tools/index.html",
+      "destination": "/calculators.html",
+      "permanent": true
+    },
+    {
+      "source": "/tools/",
+      "destination": "/calculators.html",
+      "permanent": true
+    },
+    {
+      "source": "/tools",
+      "destination": "/calculators.html",
+      "permanent": true
+    },
+    {
+      "source": "/admissions/index.html",
+      "destination": "/admissions/uptac-choice-filling-predictor-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/admissions/",
+      "destination": "/admissions/uptac-choice-filling-predictor-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/admissions",
+      "destination": "/admissions/uptac-choice-filling-predictor-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/admissions/uptac-choice-filling-predictor.html",
+      "destination": "/admissions/uptac-choice-filling-predictor-2026.html",
       "permanent": true
     }
   ],
@@ -64,6 +2489,10 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
         }
       ]
     },

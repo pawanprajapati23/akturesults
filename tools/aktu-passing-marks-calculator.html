@@ -137,39 +137,53 @@
 <tbody>
 <tr>
 <td><strong>Internal Sessional Max</strong></td>
-<td>30 Marks</td>
+<td>30 Marks (50 under NEP 2022+)</td>
 <td>50 Marks</td>
 <td>50 Marks</td>
 </tr>
 <tr>
-<td><strong>Minimum External Needed (35%)</strong></td>
-<td><strong>25 Marks out of 70</strong></td>
-<td>35 Marks out of 100</td>
-<td>25 Marks out of 50</td>
+<td><strong>Minimum External Needed</strong></td>
+<td><strong>21 Marks out of 70 (30%)</strong></td>
+<td>30 Marks out of 100 (30%)</td>
+<td>25 Marks out of 50 (50%)</td>
 </tr>
 <tr>
-<td><strong>Minimum Total Needed (40%)</strong></td>
-<td><strong>40 Marks out of 100</strong></td>
-<td>60 Marks out of 150</td>
-<td>50 Marks out of 100</td>
+<td><strong>Minimum Total Needed (40% / 50%)</strong></td>
+<td><strong>40 Marks out of 100 (40%)</strong></td>
+<td>60 Marks out of 150 (40%)</td>
+<td>50 Marks out of 100 (50%)</td>
 </tr>
 </tbody>
 </table>
-<h3 style="font-size:19px; color:#3730a3; margin-top:25px; margin-bottom:12px; font-weight:700;">🎁 AKTU 7-Mark Grace Rule (PWG)</h3>
-<p>If a candidate passes in external theory baseline (25/70) but falls short of total 40 marks by up to <strong>7 marks across the academic year</strong>, AKTU awards Grace Marks automatically. Result is marked as <code>PWG</code> (Passed With Grace).</p>
+<h3 style="font-size:19px; color:#3730a3; margin-top:25px; margin-bottom:12px; font-weight:700;">🎁 AKTU Grace Marks Rule (PWG - 10 Marks Annual / 5 Per Subject)</h3>
+<p>Under AKTU CBCS/NEP Ordinance, if a candidate scores at least <strong>21/70 (30%)</strong> in external theory and falls short of the 40/100 aggregate by up to <strong>5 marks per subject (max 10 marks per academic year across odd + even semesters)</strong>, AKTU awards Grace Marks automatically (7 marks max in some legacy schemes). Result is marked as <code>PWG</code> (Passed With Grace).</p>
 </section>
 </div>
 <script>
         function calculatePass(e) {
             e.preventDefault();
             const internal = parseFloat(document.getElementById('internalMarks').value);
-            const maxExt = parseInt(document.getElementById('maxExternal').value);
+            const maxExt = parseInt(document.getElementById('maxExternal').value, 10);
 
-            const minExtRule = Math.ceil(maxExt * 0.35);
-            const totalMax = internal + maxExt;
-            const minTotalNeeded = Math.ceil(totalMax * 0.40);
+            if (isNaN(internal) || internal < 0) return;
 
-            const extNeededForTotal = minTotalNeeded - internal;
+            let minExtRule, minTotalNeeded, internalMax;
+            if (maxExt === 70) {
+                internalMax = 30;
+                minExtRule = 21; // 30% of 70
+                minTotalNeeded = 40; // 40% of 100
+            } else if (maxExt === 100) {
+                internalMax = 50;
+                minExtRule = 30; // 30% of 100
+                minTotalNeeded = 60; // 40% of 150
+            } else {
+                internalMax = 50;
+                minExtRule = 25; // 50% of 50 practical
+                minTotalNeeded = 50; // 50% of 100 practical
+            }
+
+            const cappedInternal = Math.min(internal, internalMax);
+            const extNeededForTotal = minTotalNeeded - cappedInternal;
             const finalExtRequired = Math.max(minExtRule, extNeededForTotal);
 
             const resBox = document.getElementById('resultBox');
@@ -180,20 +194,20 @@
                 resBox.style.background = '#dcfce7';
                 resBox.style.borderColor = '#16a34a';
                 statusTitle.style.color = '#15803d';
-                statusTitle.innerText = `✅ Safe Zone! You need ${minExtRule} Marks in External Exam`;
-                statusDesc.innerHTML = `Since your internal marks are <strong>${internal}/30</strong>, you only need to score the baseline <strong>${minExtRule} out of 70 marks (35%)</strong> in external theory to pass smoothly!`;
+                statusTitle.innerText = `✅ Safe Zone! You need ${minExtRule} Marks out of ${maxExt}`;
+                statusDesc.innerHTML = `Since your internal marks are <strong>${cappedInternal}/${internalMax}</strong>, you only need to score the mandatory <strong>${minExtRule} out of ${maxExt}</strong> in external exam to pass smoothly!`;
             } else if (finalExtRequired <= maxExt) {
                 resBox.style.background = '#fef3c7';
                 resBox.style.borderColor = '#d97706';
                 statusTitle.style.color = '#b45309';
                 statusTitle.innerText = `⚠️ Moderate Target: You need ${finalExtRequired} Marks out of ${maxExt}`;
-                statusDesc.innerHTML = `Your internal score is <strong>${internal}/30</strong>. To reach the combined passing requirement of 40/100, you must score at least <strong>${finalExtRequired} out of ${maxExt}</strong> in external theory!`;
+                statusDesc.innerHTML = `Your internal score is <strong>${cappedInternal}/${internalMax}</strong>. To reach the combined passing requirement of <strong>${minTotalNeeded}/${internalMax + maxExt}</strong>, you must score at least <strong>${finalExtRequired} out of ${maxExt}</strong> in external exam!`;
             } else {
                 resBox.style.background = '#fee2e2';
                 resBox.style.borderColor = '#dc2626';
                 statusTitle.style.color = '#b91c1c';
                 statusTitle.innerText = `🚨 High Back Paper Risk! Grace Marks May Apply`;
-                statusDesc.innerHTML = `With internal score of ${internal}/30, scoring enough for 40 total marks requires ${finalExtRequired}/${maxExt}. Prepare well and attempt 7-mark questions to qualify for <strong>AKTU 7-mark Grace Rule (PWG)</strong>.`;
+                statusDesc.innerHTML = `With internal score of ${cappedInternal}/${internalMax}, reaching ${minTotalNeeded} total marks requires ${finalExtRequired}/${maxExt}. Score at least ${minExtRule}/${maxExt} in theory and check eligibility under the <strong>AKTU Grace Rule (PWG: up to 5 marks/subject, 10 marks/year)</strong>.`;
             }
 
             resBox.style.display = 'block';
